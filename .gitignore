@@ -1,26 +1,19 @@
 # Visual Studio
 .vs/
-.vscode/
+ipch/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.ipch
 
 # Build folders
 Debug/
 Release/
 x64/
 x86/
-bin/
-obj/
 
-# Database and cache
-*.VC.db
-*.VC.opendb
-*.suo
-*.user
-*.ipch
-*.pdb
-
-# Executables & libraries
+# Executables
 *.exe
 *.dll
-
-# Logs
-*.log
+*.pdb
